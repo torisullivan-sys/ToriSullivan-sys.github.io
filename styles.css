@@ -151,3 +151,37 @@ footer p { margin: 0; }
     gap: 20px;
   }
 }
+
+/* Experience layout redesign */
+
+#experience {
+  display: block;
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+#experience .section-heading {
+  margin-bottom: 30px;
+}
+
+#experience .section-heading h2 {
+  font-size: clamp(2rem, 3vw, 2.8rem);
+}
+
+#experience .experience-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 50px;
+  border-top: none;
+}
+
+#experience .experience-item {
+  padding: 20px 0;
+  min-width: 0;
+}
+
+@media (max-width: 760px) {
+  #experience .experience-list {
+    grid-template-columns: 1fr;
+  }
+}
