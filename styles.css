@@ -93,22 +93,25 @@ footer p { margin: 0; }
 }
 /* Compact credentials and recognition section */
 #credentials {
-  padding-top: 65px;
-  padding-bottom: 65px;
+  padding-top: 45px;
+  padding-bottom: 45px;
 }
 
 #credentials .experience-item {
-  padding-top: 20px;
-  padding-bottom: 20px;
+  padding: 12px 0;
 }
 
 #credentials .experience-item h3 {
-  margin-top: 8px;
-  margin-bottom: 6px;
+  margin: 5px 0;
 }
 
 #credentials .experience-item p {
-  margin-bottom: 6px;
+  margin: 3px 0;
+  line-height: 1.4;
+}
+
+#credentials .experience-item .eyebrow {
+  margin-bottom: 8px;
 }
 
 #credentials .experience-list {
