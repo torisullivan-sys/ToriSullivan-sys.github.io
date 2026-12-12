@@ -117,3 +117,37 @@ footer p { margin: 0; }
 #credentials .experience-list {
   gap: 0;
 }
+
+/* Credentials layout redesign */
+
+#credentials {
+  display: block;
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+#credentials .section-heading {
+  margin-bottom: 30px;
+}
+
+#credentials .section-heading h2 {
+  font-size: clamp(2rem, 3vw, 2.8rem);
+}
+
+#credentials .credentials-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+#credentials .credentials-column {
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  #credentials .credentials-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
