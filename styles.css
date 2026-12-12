@@ -91,3 +91,26 @@ footer p { margin: 0; }
   .principles-grid { gap: 20px; }
   footer { gap: 15px; flex-wrap: wrap; }
 }
+/* Compact credentials and recognition section */
+#credentials {
+  padding-top: 65px;
+  padding-bottom: 65px;
+}
+
+#credentials .experience-item {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+#credentials .experience-item h3 {
+  margin-top: 8px;
+  margin-bottom: 6px;
+}
+
+#credentials .experience-item p {
+  margin-bottom: 6px;
+}
+
+#credentials .experience-list {
+  gap: 0;
+}
